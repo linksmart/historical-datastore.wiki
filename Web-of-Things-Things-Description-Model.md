@@ -5,7 +5,12 @@ HDS shall provide the following features
 
 
 # Creating a Things Description
+TBA
 # Fetching the Things Description
+TBA
 # Updating the Things Description
+TBA
 # Posting observations
-# Fetching Observations 
+TBA
+# Fetching Observations
+TBA 
