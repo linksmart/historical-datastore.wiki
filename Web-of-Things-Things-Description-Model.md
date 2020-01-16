@@ -52,7 +52,6 @@ The HDS shall reply with `201 CREATED`
 	    }],
         },
         "storage" : { 
-	   "readOnly" : true,
             "type": "float",
             "forms": [{"href": "/data/urn:dev:ops:32473-WoTTemp-1234","security": ["basic_sc"]}]
         }
@@ -67,8 +66,8 @@ Notice that `properties/storage` is a new attribute.  `properties/storage` repre
 Create a `HTTP POST` request to `http://<hdsurl>/data/urn:dev:ops:32473-WoTTemp-1234` with JSON content with senml such as the one below: 
 ```JSON
 [
-  {"bn":"urn:dev:ops:32473-WoTTemp-1234","bu":"Cel","t":1.276020076e+09, "v":20},
-  {"t":1.276020091e+09, "v":23.5},
+  {"bn":"urn:dev:ops:32473-WoTTemp-1234","bu":"Cel","t":1579192670, "v":20},
+  {"t":1579192670, "v":23.5},
 ]
 ```
 
