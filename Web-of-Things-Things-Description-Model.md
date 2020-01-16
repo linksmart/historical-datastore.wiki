@@ -5,12 +5,73 @@ HDS shall provide the following features
 
 
 # Creating a Things Description
-TBA
+Create a `HTTP POST` request to `http://<hdsurl>/things` with JSON such as the one below
+```JSON
+{
+    "@context": "https://www.w3.org/2019/wot/td/v1",
+    "id": "urn:dev:ops:32473-WoTTemp-1234",
+    "title": "MyTemperatureSensor",
+    "securityDefinitions": {
+        "basic_sc": {"scheme": "basic", "in":"header"}
+    },
+    "security": ["basic_sc"],
+    "properties": {
+        "source" : { 
+            "type": "float",
+            "forms": [{
+		"href": "https://gw1.iot/status", 
+	         "contentType": "application/senml+json",
+		 "op": ["readproperty", "writeproperty"],
+		 "security": ["basic_sc"]
+	    }],
+        }
+    }
+}
+```
+The HDS shall reply with `201 CREATED`
+
 # Fetching the Things Description
-TBA
-# Updating the Things Description
-TBA
+`HTTP GET` request to `http://<hdsurl>/things` request will get the `20O OK` with the following content
+```JSON
+[{
+    "@context": "https://www.w3.org/2019/wot/td/v1",
+    "id": "urn:dev:ops:32473-WoTTemp-1234",
+    "title": "MyLampThing",
+    "securityDefinitions": {
+        "basic_sc": {"scheme": "basic", "in":"header"}
+    },
+    "security": ["basic_sc"],
+    "properties": {
+        "source" : { 
+            "type": "float",
+            "forms": [{
+		"href": "https://gw1.iot/status", 
+	         "contentType": "application/senml+json",
+		 "op": ["readproperty", "writeproperty"],
+		 "security": ["basic_sc"]
+	    }],
+        },
+        "storage" : { 
+	   "readOnly" : true,
+            "type": "float",
+            "forms": [{"href": "/data/urn:dev:ops:32473-WoTTemp-1234","security": ["basic_sc"]}]
+        }
+    }
+}]
+
+
+```
+Notice that `properties/storage` is a new attribute.  `properties/storage` represents the url at which the observations can be stored.
+
 # Posting observations
-TBA
+Create a `HTTP POST` request to `http://<hdsurl>/data/urn:dev:ops:32473-WoTTemp-1234` with JSON content with senml such as the one below: 
+```JSON
+[
+  {"bn":"urn:dev:ops:32473-WoTTemp-1234","bu":"Cel","t":1.276020076e+09, "v":20},
+  {"t":1.276020091e+09, "v":23.5},
+]
+```
+
 # Fetching Observations
-TBA 
+
+`HTTP GET` request to `http://<hdsurl>/data/urn:dev:ops:32473-WoTTemp-1234` shall give the senml pages
