@@ -74,4 +74,4 @@ Create a `HTTP POST` request to `http://<hdsurl>/data/urn:dev:ops:32473-WoTTemp-
 
 # Fetching Observations
 
-`HTTP GET` request to `http://<hdsurl>/data/urn:dev:ops:32473-WoTTemp-1234` shall give the senml pages
+`HTTP GET` request to `http://<hdsurl>/data/urn:dev:ops:32473-WoTTemp-1234` shall give the senml array.
