@@ -67,10 +67,16 @@ Create a `HTTP POST` request to `http://<hdsurl>/data/urn:dev:ops:32473-WoTTemp-
 ```JSON
 [
   {"bn":"urn:dev:ops:32473-WoTTemp-1234","bu":"Cel","t":1579192670, "v":20},
-  {"t":1579192670, "v":23.5},
+  {"t":1579192675, "v":23.5},
 ]
 ```
 
 # Fetching Observations
 
-`HTTP GET` request to `http://<hdsurl>/data/urn:dev:ops:32473-WoTTemp-1234` shall give the senml array.
+`HTTP GET` request to `http://<hdsurl>/data/urn:dev:ops:32473-WoTTemp-1234` shall give the [normalized](https://tools.ietf.org/html/rfc8428#section-4.6) senml array as below:
+```JSON
+[
+  {"bn":"urn:dev:ops:32473-WoTTemp-1234","bu":"Cel","t":1579192670, "v":20},
+  {"bn":"urn:dev:ops:32473-WoTTemp-1234","bu":"Cel","t":1579192675, "v":23.5},
+]
+```
