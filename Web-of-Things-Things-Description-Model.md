@@ -16,10 +16,10 @@ Create a `HTTP POST` request to `http://example-hds.eu/things` with JSON such as
     },
     "security": ["basic_sc"],
     "properties": {
-        "source" : { 
+        "current" : { 
             "type": "float",
             "forms": [{
-		"href": "https://gw1.iot/status", 
+		"href": "https://gw1.iot/temp", 
 	         "contentType": "application/senml+json",
 		 "op": ["readproperty", "writeproperty"],
 		 "security": ["basic_sc"]
@@ -36,22 +36,22 @@ The HDS shall reply with `201 CREATED`
 [{
     "@context": "https://www.w3.org/2019/wot/td/v1",
     "id": "urn:dev:ops:32473-WoTTemp-1234",
-    "title": "MyLampThing",
+    "title": "MyTemperatureSensor",
     "securityDefinitions": {
         "basic_sc": {"scheme": "basic", "in":"header"}
     },
     "security": ["basic_sc"],
     "properties": {
-        "source" : { 
+        "current" : { 
             "type": "float",
             "forms": [{
-		"href": "https://gw1.iot/status", 
+		"href": "https://gw1.iot/temp", 
 	         "contentType": "application/senml+json",
 		 "op": ["readproperty", "writeproperty"],
 		 "security": ["basic_sc"]
 	    }],
         },
-        "storage" : { 
+        "history" : { 
             "type": "float",
             "forms": [{"href": "/data/urn:dev:ops:32473-WoTTemp-1234","security": ["basic_sc"]}]
         }
@@ -60,7 +60,7 @@ The HDS shall reply with `201 CREATED`
 
 
 ```
-Notice that `properties/storage` is a new attribute.  `properties/storage` represents the url at which the observations can be stored.
+Notice that `properties/history` is a new attribute.  `properties/history` represents the url at which the observations can be stored.
 
 # Posting observations
 Create a `HTTP POST` request to `http://example-hds.eu/data/urn:dev:ops:32473-WoTTemp-1234` with JSON content with senml such as the one below: 
