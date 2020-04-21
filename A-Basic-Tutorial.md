@@ -1,7 +1,7 @@
-In this tutorial, we will create three datastreams of different types: number (temperature in the terrace) , boolean (status of lamp in the kitchen) and string (status of the cat lying in hall) and submit three dummy measurements for each. We will use curl as a simple http client but you can use any modern tool such as httpie or Postman for these operations. 
+In this tutorial, we will create three datastreams of different types: number (temperature in the terrace) , boolean (status of lamp in the kitchen) and string (status of the cat lying in hall) and submit dummy measurements for each. We will use curl as a simple http client but you can use any modern tool such as httpie or Postman for these operations. 
 
-# Create three datastreams
-### Temperature Measurement (float)
+# Create the Datastreams
+### Temperature Measurement (Float)
 The resource field is the name of this datastream which must be a valid URI. 
 ```bash
 curl -X POST -i \
@@ -32,7 +32,7 @@ Date: Fri, 07 Jun 2019 09:20:12 GMT
 Content-Length: 0
 Copy the location header from the response:
 ```
-### Cat behaviour (String)
+### Cat Behaviour (String)
 ```
 curl -X POST -i \
   http://localhost:8085/registry/ \
@@ -102,14 +102,14 @@ Now, submit some sensor values. You can add other SenML fields (e.g. u for unit)
 $curl -X POST \
 http://localhost:8085/data/ \
 -H 'content-type: application/senml+json' \
--d '[{"n":"terrace/temperature","v":24.5},{"n":"hall/cat","vs":"active"},{"n":"kitchen/lamp","vb":"true"} ]'
+-d '[{"n":"terrace/temperature","v":24.5},{"n":"hall/cat","vs":"Active"},{"n":"kitchen/lamp","vb":"true"} ]'
 ```
 ### Single Measurements
 ```
 $curl -X POST \
   http://localhost:8085/data/dummy/location1/sensor1/temperature \
   -H 'content-type: application/senml+json' \
-  -d '[{"n":"hall/ca","vs":"yawning"}]'
+  -d '[{"n":"hall/ca","vs":"Yawning"}]'
 ```
 # Get the Measurements
 ### Get Measurements from Single Datastream
@@ -122,7 +122,7 @@ curl http://localhost:8085/data/terrace/temperature
          "n":"terrace/temperature",
          "u":"Cel",
          "t":1583860227.5185332,
-         "v":19.115799670689995
+         "v":24.5
       }
    ],
    "took":0.000778505
@@ -156,15 +156,15 @@ curl http://localhost:8085/data/terrace/temperature,hall/cat,kitchen/lamp?from=2
       "bn": "terrace/temperature",
       "u": "Cel",
       "t": 1583860227.5185332,
-      "v": 19.115799670689995
+      "v": 24.5
     },
     {
       "u": "Cel",
       "t": 1583860222.5185845,
-      "v": 20.56714613731785
+      "v": 22.5
     }
   ],
   "took": 0.00126406
 }
 ```
-Notice that we have used comma separated list of data stream names in the query. In addition, `denormalize=n` [denormalizes](https://tools.ietf.org/html/rfc8428#section-4.6) the name field. More about the query parameters can be found in the [OpenAPI documentation](https://linksmart.eu/swagger-ui/dist/?url=https://raw.githubusercontent.com/linksmart/historical-datastore/master/apidoc/swagger.yaml).
+Notice that we have used comma-separated list of data stream names in the query. In addition, `denormalize=n` [denormalizes](https://tools.ietf.org/html/rfc8428#section-4.6) the name field. More about the query parameters can be found in the [OpenAPI documentation](https://linksmart.eu/swagger-ui/dist/?url=https://raw.githubusercontent.com/linksmart/historical-datastore/master/apidoc/swagger.yaml).
