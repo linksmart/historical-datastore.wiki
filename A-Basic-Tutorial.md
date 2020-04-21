@@ -1,4 +1,4 @@
-In this tutorial, we will create three datastreams of different types: number (temperature in the terrace) , boolean (status of lamp in the kitchen) and string (status of the cat lying in hall) and submit dummy measurements for each. We will use curl as a simple http client but you can use any modern tool such as httpie or Postman for these operations. 
+In this tutorial for using Historical Datastore, we will create three datastreams of different types: number (temperature in the terrace), boolean (status of lamp in the kitchen) and string (status of the cat lying in hall) and submit dummy measurements for each. We will use curl as a simple http client but you can use any modern tool such as httpie or Postman for these operations. 
 
 # Create the Datastreams
 ### Temperature Measurement (Float)
