@@ -12,17 +12,17 @@ HDS offers two APIs:
 
 -   [Deployment](https://github.com/linksmart/historical-datastore/wiki/Deployment)
 -   [Configuration](https://github.com/linksmart/historical-datastore/wiki/Configuration)
--   [Visualization - Grafana Plugin](https://docs.linksmart.eu/display/HDS/Grafana+Datasource+Plugin+for+Historical+Datastore)
+-   [Visualization - Grafana Plugin](https://github.com/linksmart/historical-datastore/wiki/Grafana-Datasource-Plugin-for-Historical-Datastore)
 -   [Tutorial](https://github.com/linksmart/historical-datastore/wiki/A-Basic-Tutorial)
 
 # API Description
 
 -   [OpenAPI Documentation](https://linksmart.eu/swagger-ui/dist/?url=https://raw.githubusercontent.com/linksmart/historical-datastore/master/apidoc/swagger.yaml)
--   [API Overview](https://docs.linksmart.eu/display/HDS/API+Description)
+-   [API Overview](https://github.com/linksmart/historical-datastore/wiki/API-Overview)
 
 # Other Tools
 
--   [Data Exporter](https://docs.linksmart.eu/display/HDS/Data+Exporter)
+-   [Data Exporter](https://github.com/linksmart/historical-datastore/wiki/Data-Exporter)
 
 # Developer Documentation
 
