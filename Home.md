@@ -10,7 +10,7 @@ HDS offers two APIs:
 
 # Getting Started
 
--   [Deployment](https://docs.linksmart.eu/display/HDS/Deployment)
+-   [Deployment](https://github.com/linksmart/historical-datastore/wiki/Deployment)
 -   [Configuration](https://docs.linksmart.eu/display/HDS/Configuration)
 -   [Visualization - Grafana Plugin](https://docs.linksmart.eu/display/HDS/Grafana+Datasource+Plugin+for+Historical+Datastore)
 -   [Tutorial](https://github.com/linksmart/historical-datastore/wiki/A-Basic-Tutorial)
