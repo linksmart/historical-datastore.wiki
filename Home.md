@@ -1,5 +1,5 @@
 
-LinkSmart Historical Datastore (HDS) is a modular service for time-series data storage. This service is designed to store time-series data on low power devices and single board computers and to accept data from constrained devices. HDS uses [Sensor Measurement Lists (SenML)](https://tools.ietf.org/html/rfc8428) as the data format for storage and retrieval. Metadata related to the data is also stored in HDS using registry API.
+LinkSmart Historical Datastore (HDS) is a modular service for time-series data storage. This service is designed to store time-series data on low power devices and single-board computers and to accept data from constrained devices. HDS uses [Sensor Measurement Lists (SenML)](https://tools.ietf.org/html/rfc8428) as the data format for storage and retrieval. Metadata related to the data is also stored in HDS using registry API.
 
 ![Historical Datastore Teaser](https://github.com/linksmart/historical-datastore/wiki/figures/teaser.png)
 
