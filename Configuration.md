@@ -16,7 +16,7 @@ where
 -   **`serviceID`** is the client ID used for registering the HDS as MQTT client or Service in  [Service Catalog](https://github.com/linksmart/service-catalog) (see the setting "serviceCatalog"). If not provided, then a random UUID is used.
 -   **`http`** is the configuration of HTTP server
     -   **`publicEndpoint`** is the HTTP address used by HDS in public domain
-    -   **`bindAddr`**is the HTTP bind address which the server listens on
+    -   **`bindAddr`** is the HTTP bind address which the server listens on
     -   **`bindPort`** is the HTTP bind port
 -   **`registry`** is the configuration of HDS registry
     -   **`backend`** is the configuration of the storage backend
