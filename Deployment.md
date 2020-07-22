@@ -8,7 +8,7 @@ where the flag option -v $(pwd)/hdsdata:/data is optional. The flag -v mounts a 
 
   
 
-For a [configuration](https://docs.linksmart.eu/display/HDS/Configuration) file located at 
+For a [configuration](Configuration) file located at 
 ```bash
 docker run -p 8085:8085 -v $(pwd)/hdsconf:/data:/conf -v $(pwd)/hdsdata:/data linksmart/hds -conf /conf/config-file.json
 ```
