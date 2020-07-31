@@ -26,7 +26,7 @@ where
 -   **`data`** is the configuration of HDS data API
     -   **`backend`** is the configuration of the storage backend
         -   **`type`** is the type of the backend (i.e. currently only `sqlite`)
-        -   **`dsn`** is the Data Source Name for storage backend. For SQLite, a complete description and examples can be found [in the README of go-sqlite3 driver](https://github.com/mattn/go-sqlite3#connection-string))
+        -   **`dsn`** is the Data Source Name for storage backend. For SQLite, a complete description and example DB configurations can be found [in the README of go-sqlite3 driver](https://github.com/mattn/go-sqlite3#connection-string))
     -   **`autoRegistration`** (either _true_ or _false_) is a flag enabling registration of newly submitted data stream automatically to the registry
 - **`serviceCatalog`** is the optional server information for a [Service Catalog](https://github.com/linksmart/service-catalog)
 	-   **`discover`** is a flag enabling automatic discovery of the Service Catalog
