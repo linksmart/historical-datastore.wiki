@@ -22,12 +22,12 @@ Historical datastore can subscribe to different MQTT topics to fetch different t
      }
 }
 ```
-## GRPC API 
-The GRPC API follows the server definitions as defined in [service.proto](https://github.com/linksmart/historical-datastore/blob/master/protobuf/service.proto).
+## gRPC API 
+The gRPC API follows the server definitions as defined in [service.proto](https://github.com/linksmart/historical-datastore/blob/master/protobuf/service.proto).
 This defines two services, namely, `Registry` and `Data`. 
 
 #### Data
-GRPC clients can
+gRPC clients can
   - Populate the datastore server with new data (publishing new sensor measurements)
   - Retrieve the values of a single and multiple data sources, as well as querying historical/aggregated data based on time. 
   - Subscribe to a time series to get a continuous stream of measurements.
@@ -35,5 +35,5 @@ GRPC clients can
    An example go client can follow/use the methods defined in [data/grpc_client.go](https://github.com/linksmart/historical-datastore/blob/master/data/grpc_client.go)
 
 #### Registry 
-GRPC clients can perform CRUD operations and filtering methods for time series metadata.
+gRPC clients can perform CRUD operations and filtering methods for time series metadata.
 An example client can follow/use the methods defined in [registry/grpc_client.go](https://github.com/linksmart/historical-datastore/blob/master/registry/grpc_client.go)
