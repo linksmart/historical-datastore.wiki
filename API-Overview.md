@@ -16,7 +16,7 @@ Historical datastore can subscribe to different MQTT topics to fetch different t
   "source": {
      "type": "MQTT",
      "url": "ssl://example.com:8883",
-     "topic": "ftz/r1",
+     "topic": "example/terrace/temperature",
      "username": "username",
      "password": "password"
      }
