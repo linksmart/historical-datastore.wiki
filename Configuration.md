@@ -22,7 +22,6 @@ where
     -   **`backend`** is the configuration of the storage backend
         -   **`type`** is the type of the backend (i.e. currently only `leveldb`)
         -   **`dsn`** is the Data Source Name for storage backend (for `leveldb`, the dsn may be relative or absolute directory path)
-    -   **`retentionPeriods`** not used now
 -   **`data`** is the configuration of HDS data API
     -   **`backend`** is the configuration of the storage backend
         -   **`type`** is the type of the backend (i.e. currently only `sqlite`)
