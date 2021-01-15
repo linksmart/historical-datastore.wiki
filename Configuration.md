@@ -46,6 +46,6 @@ where
     -   **`authorization`** - optional, see [authorization configuration](https://github.com/linksmart/go-sec/wiki/Authorization)
 ## DSN for SQlite
   - A complete description and example DB configurations can be found [in the README of go-sqlite3 driver](https://github.com/mattn/go-sqlite3#connection-string)
-  - Each time series corresponds to a table in SQLite database. During bulk insertions involving multiple time series at a time, it is possible that the HDS might cause `"database is locked"` errors. In order to avoid locking the complete database, it is wise to enable shared cache mode by having `?cache=shared` in the DSN string.
+  - Each time series corresponds to a table in SQLite database. During insertions involving multiple time series at a time with a higher ingestion rate, it is possible that the HDS might cause `"database is locked"` errors. In order to avoid locking the complete database, it is wise to enable shared cache mode by having `?cache=shared` in the DSN string. In addition, [WAL](http://www.sqlite.org/draft/wal.html) is enabled by appending `?_journal=WAL`. This improves the insertion rate and does not lock the read operations during insertion.
    
            
