@@ -3,8 +3,8 @@ LinkSmart Historical Datastore (HDS) is a modular service for time-series data s
 
 HDS offers two APIs:
 
--   **Registry API** : Submission, retrieval and updation of meta-data for sensor measurements.
--   **Data API** : Submission and retrieval of sensor measurements.
+-   **Registry API** : Submission, retrieval and updation of meta-data for sensor measurements (over HTTP and gRPC).
+-   **Data API** : Submission,retrieval and deletion of sensor measurements (HTTP and gRPC). It is also possible to publish measurements via MQTT or gRPC. Also it is possible to subscribe to the incoming measurements using gRPC.
 
 # Getting Started
 
