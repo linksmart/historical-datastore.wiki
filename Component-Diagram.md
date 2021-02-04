@@ -1,6 +1,6 @@
 The relationship between components of Historical Datastore (HDS) is illustrated in the diagram below:
 
-![](https://raw.githubusercontent.com/wiki/linksmart/historical-datastore/figures/component-diagram.jpg)
+![](https://raw.githubusercontent.com/wiki/linksmart/historical-datastore/figures/component-diagram.png)
 
   
 
@@ -20,7 +20,10 @@ Data provides an interface to store and access historical data. The API exposes 
 
 This component loads a JSON file containing configuration of Historical Datastore and its APIs. These configurations can be overriden by the environmental variables. Upon startup, the component loads the configuration object and provides an interface for structured retrieval of the attributes.
 
+## HDS Sync
+This component is responsible to synchronize the data between two instances of HDS. This component is still under development
 
-## OAuth Client
 
-This component exchanges user credentials with an Authentication Server for access ticket to a Service Catalog. The client also takes care of ticket renewals and invalidation upon service updates and de-registration respectively.
+## DNS Registrator
+
+This component is responsible for registering DNS-SD instance for HDS
